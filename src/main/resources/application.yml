@@ -15,3 +15,6 @@ storage:
 logging:
   level:
     local.epul4a.fotosharing: DEBUG
+app:
+  admin:
+    password: ${APP_ADMIN_PASSWORD:}
