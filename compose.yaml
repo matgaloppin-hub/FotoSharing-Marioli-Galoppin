@@ -9,11 +9,6 @@ services:
     volumes:
       - db_data:/var/lib/mysql
       - ./db/init:/docker-entrypoint-initdb.d:ro
-    healthcheck:
-      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
-      interval: 10s
-      timeout: 5s
-      retries: 10
 
   app:
     build: .
@@ -22,11 +17,11 @@ services:
       SPRING_DATASOURCE_USERNAME: ${MARIADB_USER}
       SPRING_DATASOURCE_PASSWORD: ${MARIADB_PASSWORD}
       APP_ADMIN_PASSWORD: ${APP_ADMIN_PASSWORD}
+      STORAGE_LOCATION: /data/uploads
     volumes:
-      - uploads_data:/app/uploads
+      - uploads_data:/data/uploads
     depends_on:
-      db:
-        condition: service_healthy
+      - db
 
   web:
     image: nginx:alpine
