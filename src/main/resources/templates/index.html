@@ -6,7 +6,7 @@
 </head>
 <body>
     <h1>FotoSharing</h1>
-    <p>Page d'accueil (connecté).</p>
+    <p>Connecté en tant que <strong th:text="${email}"></strong></p>
     <form th:action="@{/logout}" method="post">
         <button type="submit">Déconnexion</button>
     </form>

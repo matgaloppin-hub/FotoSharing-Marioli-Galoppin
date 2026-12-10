@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription</title>
+</head>
+<body>
+    <h1>Inscription</h1>
+
+    <form th:action="@{/register}" th:object="${user}" method="post">
+
+        <div th:if="${#fields.hasGlobalErrors()}">
+            <p th:each="err : ${#fields.globalErrors()}" th:text="${err}"></p>
+        </div>
+
+        <p>
+            <label>E-mail <input type="email" th:field="*{email}"></label>
+            <span th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></span>
+        </p>
+        <p>
+            <label>Nom d'utilisateur <input type="text" th:field="*{username}"></label>
+            <span th:if="${#fields.hasErrors('username')}" th:errors="*{username}"></span>
+        </p>
+        <p>
+            <label>Mot de passe <input type="password" th:field="*{password}"></label>
+            <span th:if="${#fields.hasErrors('password')}" th:errors="*{password}"></span>
+        </p>
+        <button type="submit">Créer mon compte</button>
+    </form>
+
+    <p><a th:href="@{/login}">Déjà inscrit ? Se connecter</a></p>
+</body>
+</html>
