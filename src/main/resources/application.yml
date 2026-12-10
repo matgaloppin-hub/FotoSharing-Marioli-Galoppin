@@ -1,6 +1,9 @@
 spring:
   application:
     name: FotoSharing
+  jpa:
+    hibernate:
+      ddl-auto: update
   servlet:
     multipart:
       max-file-size: 5MB
