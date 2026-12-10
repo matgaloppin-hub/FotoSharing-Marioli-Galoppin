@@ -22,8 +22,9 @@ services:
       SPRING_DATASOURCE_USERNAME: ${MARIADB_USER}
       SPRING_DATASOURCE_PASSWORD: ${MARIADB_PASSWORD}
       APP_ADMIN_PASSWORD: ${APP_ADMIN_PASSWORD}
+      STORAGE_LOCATION: /data/uploads
     volumes:
-      - uploads_data:/app/uploads
+      - uploads_data:/data/uploads
     depends_on:
       db:
         condition: service_healthy
