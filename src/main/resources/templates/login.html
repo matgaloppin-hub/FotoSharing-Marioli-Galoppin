@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion</title>
+</head>
+<body>
+    <h1>Connexion</h1>
+    <p th:if="${param.error}">E-mail ou mot de passe incorrect.</p>
+    <p th:if="${param.logout}">Vous êtes déconnecté.</p>
+
+    <form th:action="@{/login}" method="post">
+        <label>E-mail <input type="email" name="email" required></label><br>
+        <label>Mot de passe <input type="password" name="password" required></label><br>
+        <button type="submit">Se connecter</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>FotoSharing</title>
+</head>
+<body>
+    <h1>FotoSharing</h1>
+    <p>Page d'accueil (connecté).</p>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Déconnexion</button>
+    </form>
+</body>
+</html>
