@@ -1,13 +1,13 @@
-package local.epul4a.uploaddemo;
+package local.epul4a.fotosharing;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class UploaddemoApplicationTests {
+class FotoSharingApplicationTests {
 
-	@Test
-	void contextLoads() {
-	}
+    @Test
+    void contextLoads() {
+    }
 
 }

@@ -31,7 +31,3 @@ build/
 
 ### VS Code ###
 .vscode/
-
-# Secrets et fichiers envoyés
-.env
-uploads/
