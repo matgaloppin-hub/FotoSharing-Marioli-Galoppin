@@ -43,7 +43,7 @@ public class Photo {
     @Column(name = "created_at", insertable = false, updatable = false)
     private LocalDateTime createdAt;
 
-    protected Photo() {
+    public Photo() {
     }
 
     public Long getId() { return id; }
