@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: FotoSharing
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+
+storage:
+  location: uploads
+
+logging:
+  level:
+    local.epul4a.fotosharing: DEBUG
